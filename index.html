@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指尖美學｜美甲款式介紹、價格估算與預約方案規劃</title>
+<meta name="description" content="用真實照片挑選法式、凝膠、貓眼、婚禮與派對美甲款式，估算價格與時間，組成你的美甲預約方案。">
+<meta name="keywords" content="美甲,凝膠指甲,法式美甲,貓眼美甲,婚禮美甲,美甲價格,美甲預約">
+<meta property="og:type" content="website"><meta property="og:title" content="指尖美學｜找到屬於你的美甲風格">
+<meta property="og:description" content="真實款式照片、價格時間估算與預約方案規劃，一次完成。">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Nail%20technician%20applies%20a%20nail%20design%20at%20a%20manicure%20table%20during%20a%20salon%20appointment.jpg?width=1400"><meta name="theme-color" content="#7c3f58">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%237c3f58'/%3E%3Cpath d='M35 78V38c0-10 30-10 30 0v40z' fill='%23f7c8d3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="#top"><span class="brand-mark">指</span><span>指尖美學<small>NAIL ATELIER</small></span></a>
+<nav><a href="#designs">款式圖鑑</a><a href="#packages">人氣方案</a><a href="#planner">預約規劃</a><a href="#care">保養指南</a></nav>
+<a class="header-cta" href="#planner">我的方案 <span id="headerCount">0</span></a>
+</header>
+<main id="top">
+<section class="hero">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nail%20technician%20applies%20a%20nail%20design%20at%20a%20manicure%20table%20during%20a%20salon%20appointment.jpg?width=1400" alt="美甲師在沙龍為客人施作指甲彩繪的真實照片">
+<div class="hero-shade"></div>
+<div class="hero-content">
+<p class="eyebrow">NAIL ART · 為日常加一點光</p>
+<h1>把喜歡的風格，<br>戴在指尖上。</h1>
+<p>從清透法式、溫柔粉色到閃耀貓眼與婚禮水晶，用真實照片挑款式，立即估算價格、施作時間與預約內容。</p>
+<form id="heroSearch" class="hero-search"><input id="heroKeyword" type="search" placeholder="想找什麼？試試「法式」「婚禮」「貓眼」"><button>找款式</button></form>
+<div class="hero-actions"><a class="button primary" href="#designs">瀏覽 12 款設計</a><a class="button ghost" href="#packages">看人氣方案</a></div>
+<dl class="stats"><div><dt>12</dt><dd>精選款式</dd></div><div><dt>5</dt><dd>風格分類</dd></div><div><dt>3</dt><dd>人氣方案</dd></div><div><dt>100%</dt><dd>真實照片</dd></div></dl>
+</div>
+</section>
+
+<section class="intro wrap"><div><p class="eyebrow dark">WHY NAILS</p><h2>美甲不只是顏色，<br>也是生活儀式感</h2></div><p>好的美甲會配合你的膚色、甲型、工作與場合：上班需要低調耐看，婚禮想要精緻上鏡，旅行則適合明亮有記憶點。這裡協助你先看懂款式，再把預算與時間安排好。</p></section>
+
+<section id="designs" class="section wrap">
+<div class="section-heading"><div><p class="eyebrow dark">DESIGN GALLERY</p><h2>挑選你的指尖風格</h2></div><p>依風格、場合或色系篩選；按下「加入方案」，下方會自動計算預估價格與施作時間。</p></div>
+<div class="filters">
+<label>搜尋<input id="keyword" type="search" placeholder="款式、顏色或關鍵字"></label>
+<label>風格<select id="styleFilter"><option value="all">全部風格</option><option>清透</option><option>優雅</option><option>甜美</option><option>個性</option><option>閃耀</option></select></label>
+<label>場合<select id="occasionFilter"><option value="all">全部場合</option><option>日常</option><option>上班</option><option>婚禮</option><option>派對</option><option>旅行</option></select></label>
+<label>排序<select id="sortSelect"><option value="popular">人氣優先</option><option value="price">價格低優先</option><option value="time">時間短優先</option></select></label>
+</div>
+<p id="resultCount" class="result-count"></p><div id="designGrid" class="design-grid"></div>
+<div id="emptyState" class="empty" hidden><h3>找不到符合的款式</h3><p>換個關鍵字或清除篩選試試。</p><button id="resetFilters" class="button secondary">清除篩選</button></div>
+</section>
+
+<section id="packages" class="packages"><div class="wrap">
+<div class="section-heading light"><div><p class="eyebrow">POPULAR PACKAGES</p><h2>不知道選哪款？先套用人氣方案</h2></div><p>三種最常見的美甲情境，套用後仍可增刪款式與加購服務。</p></div>
+<div class="package-grid">
+<article><img src="https://commons.wikimedia.org/wiki/Special:FilePath/French%20Manicure%20with%20Glitter%20nail%20art%20on%20ring%20finger.jpg?width=1400" alt="法式美甲與閃粉點綴真實照片"><div><span>日常上班 · 約 90 分鐘</span><h3>清透法式日常組</h3><p>經典法式＋極簡線條，低調、耐看，適合第一次做凝膠的人。</p><button class="button primary package-load" data-package="daily">套用方案</button></div></article>
+<article><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Acrylic%20nail%20art%20with%20crystal.jpg?width=1400" alt="水晶鑽飾美甲真實照片"><div><span>婚禮約會 · 約 150 分鐘</span><h3>婚禮優雅閃耀組</h3><p>法式閃粉＋水晶鑽飾，在鏡頭前精緻閃亮但不搶禮服風采。</p><button class="button primary package-load" data-package="bridal">套用方案</button></div></article>
+<article><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20cat%20eye%20nail%20art.jpg?width=1400" alt="藍色貓眼美甲真實照片"><div><span>派對旅行 · 約 120 分鐘</span><h3>派對貓眼吸睛組</h3><p>貓眼光澤＋亮片鑽飾，轉動手指就能看見流動光影。</p><button class="button primary package-load" data-package="party">套用方案</button></div></article>
+</div></div></section>
+
+<section id="planner" class="section wrap">
+<div class="section-heading"><div><p class="eyebrow dark">BOOKING PLANNER</p><h2>我的美甲預約方案</h2></div><p>選擇希望日期、時段與加購服務，系統會整理成可複製傳給美甲師的預約訊息。</p></div>
+<div class="planner-layout">
+<aside class="card controls">
+<label>方案名稱<input id="planName" value="我的美甲方案" maxlength="40"></label>
+<div class="two"><label>希望日期<input id="bookingDate" type="date"></label><label>時段<select id="bookingTime"><option>上午 10:00</option><option selected>下午 14:00</option><option>下午 16:00</option><option>晚上 19:00</option></select></label></div>
+<fieldset><legend>加購服務</legend>
+<label class="check"><input type="checkbox" class="addon" value="卸甲" data-price="300" data-time="30"> 卸甲 <span>+NT$300 · 30 分</span></label>
+<label class="check"><input type="checkbox" class="addon" value="延甲" data-price="800" data-time="45"> 延甲 <span>+NT$800 · 45 分</span></label>
+<label class="check"><input type="checkbox" class="addon" value="手部深層保養" data-price="600" data-time="30"> 手部深層保養 <span>+NT$600 · 30 分</span></label>
+<label class="check"><input type="checkbox" class="addon" value="足部凝膠" data-price="1000" data-time="60"> 足部凝膠 <span>+NT$1,000 · 60 分</span></label>
+</fieldset>
+<label>給美甲師的備註<textarea id="bookingNote" rows="3" placeholder="例如：甲面較薄、希望顏色淡一點、婚禮前一週施作"></textarea></label>
+<div class="summary"><div><span>已選款式</span><strong id="summaryCount">0 款</strong></div><div><span>預估時間</span><strong id="summaryTime">0 分鐘</strong></div><div class="total"><span>預估總價</span><strong id="summaryPrice">NT$0</strong></div></div>
+<p class="fine">價格為台灣美甲市場常見區間的規劃估算，實際報價依店家、甲況、設計複雜度與材料而定。</p>
+<div class="actions"><button id="copyPlan" class="button primary">複製預約訊息</button><button id="printPlan" class="button secondary">列印 / 存 PDF</button><button id="clearPlan" class="button text">清空方案</button></div>
+<p id="message" class="message"></p>
+</aside>
+<div class="card itinerary">
+<div class="itinerary-head"><div><span>YOUR NAIL PLAN</span><h3 id="planTitle">我的美甲方案</h3></div><span id="planMeta">尚未選日期</span></div>
+<div id="selectedList"></div>
+<div id="selectedEmpty" class="selected-empty"><div>✦</div><h3>還沒有選擇款式</h3><p>從上方圖鑑加入喜歡的設計，或套用一個人氣方案。</p><a class="button primary" href="#designs">去挑款式</a></div>
+<div id="advice" class="advice" hidden></div>
+</div>
+</div>
+</section>
+
+<section id="care" class="section wrap">
+<div class="section-heading"><div><p class="eyebrow dark">NAIL CARE</p><h2>讓美甲更持久的四個習慣</h2></div></div>
+<div class="tips">
+<article><span>01</span><h3>每天擦指緣油</h3><p>保持指緣柔軟，凝膠邊緣較不容易乾裂翹起，也讓雙手看起來更精緻。</p></article>
+<article><span>02</span><h3>不要用指甲開罐</h3><p>指尖是裝飾不是工具；開罐、摳貼紙與敲鍵盤過力，都可能造成缺角。</p></article>
+<article><span>03</span><h3>清潔時戴手套</h3><p>洗碗與使用清潔劑時保護雙手，能減少乾燥、褪色與凝膠邊緣受損。</p></article>
+<article><span>04</span><h3>三到四週回店卸除</h3><p>不要自行撕除凝膠。定期回店卸甲與保養，才能維持甲面健康。</p></article>
+</div>
+</section>
+
+<section class="cta wrap"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Color-options-for-nail-gel-polish-gel-lac-by-diamond-nails.jpg?width=1400" alt="美甲凝膠色卡真實照片"><div><p class="eyebrow">READY TO SHINE?</p><h2>下一雙讓人多看一眼的手，<br>從挑一款喜歡的設計開始。</h2><p>先選三款最心動的，再比較價格與施作時間。</p><a class="button light" href="#designs">開始挑款式</a></div></section>
+</main>
+<footer><div class="wrap footer-grid">
+<div><a class="brand footer-brand" href="#top"><span class="brand-mark">指</span><span>指尖美學<small>NAIL ATELIER</small></span></a><p>用真實照片與實用規劃工具，介紹美甲款式與預約準備。</p></div>
+<div><h3>快速前往</h3><a href="#designs">款式圖鑑</a><a href="#packages">人氣方案</a><a href="#planner">預約規劃</a></div>
+<div><h3>照片與資料</h3><p>照片為真實攝影作品，來源與授權詳列於 <a href="image-credits.json">image-credits.json</a>。實際價格與可預約時間請以美甲店家回覆為準。</p></div>
+</div><div class="wrap copyright">© <span id="year"></span> 指尖美學 · Made for beautiful fingertips.</div></footer>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
